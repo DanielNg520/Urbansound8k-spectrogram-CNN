@@ -1,2 +1,6 @@
 
 old
+
+# API credentials, never committed
+.kaggle/
+kaggle.json
